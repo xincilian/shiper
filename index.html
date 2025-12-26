@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protect Our Planet</title>
+    <style>
+        /* --- 基础重置和字体 --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- 容器 --- */
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- 页眉 / 导航 --- */
+        header {
+            background-color: #2E8B57; /* 海绿色 (Sea Green) */
+            color: white;
+            padding: 15px 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        /* --- 英雄（Hero）部分 --- */
+        .hero {
+            background-image: url('https://picsum.photos/seed/nature/1200/400'); /* 使用一个随机的自然图片 */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 30px;
+            text-align: center;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        /* --- 内容部分 --- */
+        .content-section {
+            background-color: white;
+            margin-top: 30px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .content-section h2 {
+            color: #2E8B57;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* --- 行动列表 --- */
+        .action-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .action-list li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        /* 使用CSS创建自定义的"勾"标记 */
+        .action-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #2E8B57;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        /* --- 页脚 --- */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            color: #777;
+            border-top: 1px solid #e0e0e0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            GreenFuture Initiative
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Protect Our Planet</h1>
+        <p>Small actions, big impact. Let's work together for a greener tomorrow.</p>
+    </section>
+
+    <div class="container">
+
+        <section class="content-section">
+            <h2>What We Can Do</h2>
+            <p>Protecting the environment starts with us. Here are simple steps you can take every day:</p>
+            
+            <ul class="action-list">
+                <li>
+                    <strong>Reduce, Reuse, Recycle:</strong> Minimize waste by choosing reusable items and recycling materials like paper, plastic, and glass.
+                </li>
+                <li>
+                    <strong>Conserve Water:</strong> Turn off the tap while brushing your teeth and fix any leaks. Every drop counts.
+                </li>
+                <li>
+                    <strong>Save Energy:</strong> Use energy-efficient appliances, turn off lights when you leave a room, and consider renewable energy sources.
+                </li>
+                <li>
+                    <strong>Plant Trees:</strong> Trees are essential for clean air. They absorb carbon dioxide and provide homes for wildlife.
+                </li>
+                <li>
+                    <strong>Choose Sustainable Products:</strong> Support businesses that use eco-friendly practices and materials.
+                </li>
+                <li>
+                    <strong>Walk, Bike, or Use Public Transit:</strong> Reduce your carbon footprint by choosing alternative transportation.
+                </li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>Why It Matters</h2>
+            <p>
+                Our planet is facing critical challenges, including climate change, pollution, and loss of biodiversity. Protecting the environment isn't just about saving nature—it's about ensuring a healthy and sustainable future for all living beings, including ourselves.
+            </p>
+            <p>
+                By making conscious choices, we can preserve natural resources, protect wildlife, and create a cleaner, safer world for generations to come.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 GreenFuture Initiative. All rights reserved.</p>
+        <p>Let's make our world a better place.</p>
+    </footer>
+
+</body>
+</html>
